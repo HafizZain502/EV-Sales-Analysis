@@ -1,0 +1,466 @@
+customer_id,product_id,model,base_price,sales_transaction_date,gender,age_group,region
+1,7,Sprint,499.99,2016-10-10 09:00:00,M,25-34,North
+2,7,Sprint,499.99,2016-10-10 10:07:00,F,35-44,South
+3,7,Sprint,499.99,2016-10-10 11:14:00,M,45+,South
+4,7,Sprint,499.99,2016-10-10 12:21:00,F,18-24,East
+5,7,Sprint,499.99,2016-10-10 13:28:00,M,25-34,East
+6,7,Sprint,499.99,2016-10-10 14:35:00,F,35-44,West
+7,7,Sprint,499.99,2016-10-10 15:42:00,M,45+,West
+8,7,Sprint,499.99,2016-10-10 16:49:00,F,18-24,North
+9,7,Sprint,499.99,2016-10-10 17:56:00,M,25-34,North
+10,7,Sprint,499.99,2016-10-10 18:03:00,F,35-44,South
+11,7,Sprint,499.99,2016-10-11 09:00:00,M,45+,South
+12,7,Sprint,499.99,2016-10-11 10:07:00,F,18-24,East
+13,7,Sprint,499.99,2016-10-11 11:14:00,M,25-34,East
+14,7,Sprint,499.99,2016-10-11 12:21:00,F,35-44,West
+15,7,Sprint,499.99,2016-10-11 13:28:00,M,45+,West
+16,7,Sprint,499.99,2016-10-11 14:35:00,F,18-24,North
+17,7,Sprint,499.99,2016-10-11 15:42:00,M,25-34,North
+18,7,Sprint,499.99,2016-10-11 16:49:00,F,35-44,South
+19,7,Sprint,499.99,2016-10-11 17:56:00,M,45+,South
+20,7,Sprint,499.99,2016-10-11 18:03:00,F,18-24,East
+21,7,Sprint,499.99,2016-10-11 09:10:00,M,25-34,East
+22,7,Sprint,499.99,2016-10-11 10:17:00,F,35-44,West
+23,7,Sprint,499.99,2016-10-12 09:00:00,M,45+,West
+24,7,Sprint,499.99,2016-10-12 10:07:00,F,18-24,North
+25,7,Sprint,499.99,2016-10-12 11:14:00,M,25-34,North
+26,7,Sprint,499.99,2016-10-12 12:21:00,F,35-44,South
+27,7,Sprint,499.99,2016-10-12 13:28:00,M,45+,South
+28,7,Sprint,499.99,2016-10-12 14:35:00,F,18-24,East
+29,7,Sprint,499.99,2016-10-12 15:42:00,M,25-34,East
+30,7,Sprint,499.99,2016-10-12 16:49:00,F,35-44,West
+31,7,Sprint,499.99,2016-10-12 17:56:00,M,45+,West
+32,7,Sprint,499.99,2016-10-12 18:03:00,F,18-24,North
+33,7,Sprint,499.99,2016-10-12 09:10:00,M,25-34,North
+34,7,Sprint,499.99,2016-10-12 10:17:00,F,35-44,South
+35,7,Sprint,499.99,2016-10-12 11:24:00,M,45+,South
+36,7,Sprint,499.99,2016-10-12 12:31:00,F,18-24,East
+37,7,Sprint,499.99,2016-10-13 09:00:00,M,25-34,East
+38,7,Sprint,499.99,2016-10-13 10:07:00,F,35-44,West
+39,7,Sprint,499.99,2016-10-13 11:14:00,M,45+,West
+40,7,Sprint,499.99,2016-10-13 12:21:00,F,18-24,North
+41,7,Sprint,499.99,2016-10-13 13:28:00,M,25-34,North
+42,7,Sprint,499.99,2016-10-13 14:35:00,F,35-44,South
+43,7,Sprint,499.99,2016-10-13 15:42:00,M,45+,South
+44,7,Sprint,499.99,2016-10-13 16:49:00,F,18-24,East
+45,7,Sprint,499.99,2016-10-13 17:56:00,M,25-34,East
+46,7,Sprint,499.99,2016-10-13 18:03:00,F,35-44,West
+47,7,Sprint,499.99,2016-10-13 09:10:00,M,45+,West
+48,7,Sprint,499.99,2016-10-13 10:17:00,F,18-24,North
+49,7,Sprint,499.99,2016-10-13 11:24:00,M,25-34,North
+50,7,Sprint,499.99,2016-10-13 12:31:00,F,35-44,South
+51,7,Sprint,499.99,2016-10-13 13:38:00,M,45+,South
+52,7,Sprint,499.99,2016-10-13 14:45:00,F,18-24,East
+53,7,Sprint,499.99,2016-10-14 09:00:00,M,25-34,East
+54,7,Sprint,499.99,2016-10-14 10:07:00,F,35-44,West
+55,7,Sprint,499.99,2016-10-14 11:14:00,M,45+,West
+56,7,Sprint,499.99,2016-10-14 12:21:00,F,18-24,North
+57,7,Sprint,499.99,2016-10-14 13:28:00,M,25-34,North
+58,7,Sprint,499.99,2016-10-14 14:35:00,F,35-44,South
+59,7,Sprint,499.99,2016-10-14 15:42:00,M,45+,South
+60,7,Sprint,499.99,2016-10-14 16:49:00,F,18-24,East
+61,7,Sprint,499.99,2016-10-14 17:56:00,M,25-34,East
+62,7,Sprint,499.99,2016-10-14 18:03:00,F,35-44,West
+63,7,Sprint,499.99,2016-10-14 09:10:00,M,45+,West
+64,7,Sprint,499.99,2016-10-14 10:17:00,F,18-24,North
+65,7,Sprint,499.99,2016-10-14 11:24:00,M,25-34,North
+66,7,Sprint,499.99,2016-10-14 12:31:00,F,35-44,South
+67,7,Sprint,499.99,2016-10-14 13:38:00,M,45+,South
+68,7,Sprint,499.99,2016-10-14 14:45:00,F,18-24,East
+69,7,Sprint,499.99,2016-10-14 15:52:00,M,25-34,East
+70,7,Sprint,499.99,2016-10-14 16:59:00,F,35-44,West
+71,7,Sprint,499.99,2016-10-15 09:00:00,M,45+,West
+72,7,Sprint,499.99,2016-10-15 10:07:00,F,18-24,North
+73,7,Sprint,499.99,2016-10-15 11:14:00,M,25-34,North
+74,7,Sprint,499.99,2016-10-15 12:21:00,F,35-44,South
+75,7,Sprint,499.99,2016-10-15 13:28:00,M,45+,South
+76,7,Sprint,499.99,2016-10-15 14:35:00,F,18-24,East
+77,7,Sprint,499.99,2016-10-15 15:42:00,M,25-34,East
+78,7,Sprint,499.99,2016-10-15 16:49:00,F,35-44,West
+79,7,Sprint,499.99,2016-10-15 17:56:00,M,45+,West
+80,7,Sprint,499.99,2016-10-15 18:03:00,F,18-24,North
+81,7,Sprint,499.99,2016-10-15 09:10:00,M,25-34,North
+82,7,Sprint,499.99,2016-10-15 10:17:00,F,35-44,South
+83,7,Sprint,499.99,2016-10-15 11:24:00,M,45+,South
+84,7,Sprint,499.99,2016-10-15 12:31:00,F,18-24,East
+85,7,Sprint,499.99,2016-10-15 13:38:00,M,25-34,East
+86,7,Sprint,499.99,2016-10-15 14:45:00,F,35-44,West
+87,7,Sprint,499.99,2016-10-15 15:52:00,M,45+,West
+88,7,Sprint,499.99,2016-10-15 16:59:00,F,18-24,North
+89,7,Sprint,499.99,2016-10-15 17:06:00,M,25-34,North
+90,7,Sprint,499.99,2016-10-15 18:13:00,F,35-44,South
+91,7,Sprint,499.99,2016-10-16 09:00:00,M,45+,South
+92,7,Sprint,499.99,2016-10-16 10:07:00,F,18-24,East
+93,7,Sprint,499.99,2016-10-16 11:14:00,M,25-34,East
+94,7,Sprint,499.99,2016-10-16 12:21:00,F,35-44,West
+95,7,Sprint,499.99,2016-10-16 13:28:00,M,45+,West
+96,7,Sprint,499.99,2016-10-16 14:35:00,F,18-24,North
+97,7,Sprint,499.99,2016-10-16 15:42:00,M,25-34,North
+98,7,Sprint,499.99,2016-10-16 16:49:00,F,35-44,South
+99,7,Sprint,499.99,2016-10-16 17:56:00,M,45+,South
+100,7,Sprint,499.99,2016-10-16 18:03:00,F,18-24,East
+101,7,Sprint,499.99,2016-10-16 09:10:00,M,25-34,East
+102,7,Sprint,499.99,2016-10-16 10:17:00,F,35-44,West
+103,7,Sprint,499.99,2016-10-16 11:24:00,M,45+,West
+104,7,Sprint,499.99,2016-10-16 12:31:00,F,18-24,North
+105,7,Sprint,499.99,2016-10-16 13:38:00,M,25-34,North
+106,7,Sprint,499.99,2016-10-16 14:45:00,F,35-44,South
+107,7,Sprint,499.99,2016-10-16 15:52:00,M,45+,South
+108,7,Sprint,499.99,2016-10-16 16:59:00,F,18-24,East
+109,7,Sprint,499.99,2016-10-16 17:06:00,M,25-34,East
+110,7,Sprint,499.99,2016-10-16 18:13:00,F,35-44,West
+111,7,Sprint,499.99,2016-10-16 09:20:00,M,45+,West
+112,7,Sprint,499.99,2016-10-16 10:27:00,F,18-24,North
+113,7,Sprint,499.99,2016-10-17 09:00:00,M,25-34,North
+114,7,Sprint,499.99,2016-10-17 10:07:00,F,35-44,South
+115,7,Sprint,499.99,2016-10-17 11:14:00,M,45+,South
+116,7,Sprint,499.99,2016-10-17 12:21:00,F,18-24,East
+117,7,Sprint,499.99,2016-10-17 13:28:00,M,25-34,East
+118,7,Sprint,499.99,2016-10-17 14:35:00,F,35-44,West
+119,7,Sprint,499.99,2016-10-17 15:42:00,M,45+,West
+120,7,Sprint,499.99,2016-10-17 16:49:00,F,18-24,North
+121,7,Sprint,499.99,2016-10-17 17:56:00,M,25-34,North
+122,7,Sprint,499.99,2016-10-17 18:03:00,F,35-44,South
+123,7,Sprint,499.99,2016-10-17 09:10:00,M,45+,South
+124,7,Sprint,499.99,2016-10-17 10:17:00,F,18-24,East
+125,7,Sprint,499.99,2016-10-17 11:24:00,M,25-34,East
+126,7,Sprint,499.99,2016-10-17 12:31:00,F,35-44,West
+127,7,Sprint,499.99,2016-10-17 13:38:00,M,45+,West
+128,7,Sprint,499.99,2016-10-17 14:45:00,F,18-24,North
+129,7,Sprint,499.99,2016-10-17 15:52:00,M,25-34,North
+130,7,Sprint,499.99,2016-10-17 16:59:00,F,35-44,South
+131,7,Sprint,499.99,2016-10-17 17:06:00,M,45+,South
+132,7,Sprint,499.99,2016-10-17 18:13:00,F,18-24,East
+133,7,Sprint,499.99,2016-10-18 09:00:00,M,25-34,East
+134,7,Sprint,499.99,2016-10-18 10:07:00,F,35-44,West
+135,7,Sprint,499.99,2016-10-18 11:14:00,M,45+,West
+136,7,Sprint,499.99,2016-10-18 12:21:00,F,18-24,North
+137,7,Sprint,499.99,2016-10-18 13:28:00,M,25-34,North
+138,7,Sprint,499.99,2016-10-18 14:35:00,F,35-44,South
+139,7,Sprint,499.99,2016-10-18 15:42:00,M,45+,South
+140,7,Sprint,499.99,2016-10-18 16:49:00,F,18-24,East
+141,7,Sprint,499.99,2016-10-18 17:56:00,M,25-34,East
+142,7,Sprint,499.99,2016-10-18 18:03:00,F,35-44,West
+143,7,Sprint,499.99,2016-10-18 09:10:00,M,45+,West
+144,7,Sprint,499.99,2016-10-18 10:17:00,F,18-24,North
+145,7,Sprint,499.99,2016-10-18 11:24:00,M,25-34,North
+146,7,Sprint,499.99,2016-10-18 12:31:00,F,35-44,South
+147,7,Sprint,499.99,2016-10-18 13:38:00,M,45+,South
+148,7,Sprint,499.99,2016-10-18 14:45:00,F,18-24,East
+149,7,Sprint,499.99,2016-10-18 15:52:00,M,25-34,East
+150,7,Sprint,499.99,2016-10-18 16:59:00,F,35-44,West
+151,7,Sprint,499.99,2016-10-20 09:00:00,M,45+,West
+152,7,Sprint,499.99,2016-10-20 10:07:00,F,18-24,North
+153,7,Sprint,499.99,2016-10-20 11:14:00,M,25-34,North
+154,7,Sprint,499.99,2016-10-20 12:21:00,F,35-44,South
+155,7,Sprint,499.99,2016-10-20 13:28:00,M,45+,South
+156,7,Sprint,499.99,2016-10-20 14:35:00,F,18-24,East
+157,7,Sprint,499.99,2016-10-20 15:42:00,M,25-34,East
+158,7,Sprint,499.99,2016-10-20 16:49:00,F,35-44,West
+159,7,Sprint,499.99,2016-10-20 17:56:00,M,45+,West
+160,7,Sprint,499.99,2016-10-20 18:03:00,F,18-24,North
+161,7,Sprint,499.99,2016-10-20 09:10:00,M,25-34,North
+162,7,Sprint,499.99,2016-10-20 10:17:00,F,35-44,South
+163,7,Sprint,499.99,2016-10-20 11:24:00,M,45+,South
+164,7,Sprint,499.99,2016-10-20 12:31:00,F,18-24,East
+165,7,Sprint,499.99,2016-10-20 13:38:00,M,25-34,East
+166,7,Sprint,499.99,2016-10-20 14:45:00,F,35-44,West
+167,7,Sprint,499.99,2016-10-21 09:00:00,M,45+,West
+168,7,Sprint,499.99,2016-10-21 10:07:00,F,18-24,North
+169,7,Sprint,499.99,2016-10-21 11:14:00,M,25-34,North
+170,7,Sprint,499.99,2016-10-21 12:21:00,F,35-44,South
+171,7,Sprint,499.99,2016-10-21 13:28:00,M,45+,South
+172,7,Sprint,499.99,2016-10-21 14:35:00,F,18-24,East
+173,7,Sprint,499.99,2016-10-21 15:42:00,M,25-34,East
+174,7,Sprint,499.99,2016-10-21 16:49:00,F,35-44,West
+175,7,Sprint,499.99,2016-10-21 17:56:00,M,45+,West
+176,7,Sprint,499.99,2016-10-21 18:03:00,F,18-24,North
+177,7,Sprint,499.99,2016-10-21 09:10:00,M,25-34,North
+178,7,Sprint,499.99,2016-10-21 10:17:00,F,35-44,South
+179,7,Sprint,499.99,2016-10-21 11:24:00,M,45+,South
+180,7,Sprint,499.99,2016-10-21 12:31:00,F,18-24,East
+181,7,Sprint,499.99,2016-10-22 09:00:00,M,25-34,East
+182,7,Sprint,499.99,2016-10-22 10:07:00,F,35-44,West
+183,7,Sprint,499.99,2016-10-22 11:14:00,M,45+,West
+184,7,Sprint,499.99,2016-10-22 12:21:00,F,18-24,North
+185,7,Sprint,499.99,2016-10-22 13:28:00,M,25-34,North
+186,7,Sprint,499.99,2016-10-22 14:35:00,F,35-44,South
+187,7,Sprint,499.99,2016-10-22 15:42:00,M,45+,South
+188,7,Sprint,499.99,2016-10-22 16:49:00,F,18-24,East
+189,7,Sprint,499.99,2016-10-22 17:56:00,M,25-34,East
+190,7,Sprint,499.99,2016-10-22 18:03:00,F,35-44,West
+191,7,Sprint,499.99,2016-10-22 09:10:00,M,45+,West
+192,7,Sprint,499.99,2016-10-22 10:17:00,F,18-24,North
+193,7,Sprint,499.99,2016-10-23 09:00:00,M,25-34,North
+194,7,Sprint,499.99,2016-10-23 10:07:00,F,35-44,South
+195,7,Sprint,499.99,2016-10-23 11:14:00,M,45+,South
+196,7,Sprint,499.99,2016-10-23 12:21:00,F,18-24,East
+197,7,Sprint,499.99,2016-10-23 13:28:00,M,25-34,East
+198,7,Sprint,499.99,2016-10-23 14:35:00,F,35-44,West
+199,7,Sprint,499.99,2016-10-23 15:42:00,M,45+,West
+200,7,Sprint,499.99,2016-10-23 16:49:00,F,18-24,North
+201,7,Sprint,499.99,2016-10-23 17:56:00,M,25-34,North
+202,7,Sprint,499.99,2016-10-23 18:03:00,F,35-44,South
+203,7,Sprint,499.99,2016-10-24 09:00:00,M,45+,South
+204,7,Sprint,499.99,2016-10-24 10:07:00,F,18-24,East
+205,7,Sprint,499.99,2016-10-24 11:14:00,M,25-34,East
+206,7,Sprint,499.99,2016-10-24 12:21:00,F,35-44,West
+207,7,Sprint,499.99,2016-10-24 13:28:00,M,45+,West
+208,7,Sprint,499.99,2016-10-24 14:35:00,F,18-24,North
+209,7,Sprint,499.99,2016-10-24 15:42:00,M,25-34,North
+210,7,Sprint,499.99,2016-10-24 16:49:00,F,35-44,South
+211,7,Sprint,499.99,2016-10-24 17:56:00,M,45+,South
+212,7,Sprint,499.99,2016-10-25 09:00:00,F,18-24,East
+213,7,Sprint,499.99,2016-10-25 10:07:00,M,25-34,East
+214,7,Sprint,499.99,2016-10-25 11:14:00,F,35-44,West
+215,7,Sprint,499.99,2016-10-25 12:21:00,M,45+,West
+216,7,Sprint,499.99,2016-10-25 13:28:00,F,18-24,North
+217,7,Sprint,499.99,2016-10-25 14:35:00,M,25-34,North
+218,7,Sprint,499.99,2016-10-25 15:42:00,F,35-44,South
+219,7,Sprint,499.99,2016-10-25 16:49:00,M,45+,South
+220,7,Sprint,499.99,2016-10-26 09:00:00,F,18-24,East
+221,7,Sprint,499.99,2016-10-26 10:07:00,M,25-34,East
+222,7,Sprint,499.99,2016-10-26 11:14:00,F,35-44,West
+223,7,Sprint,499.99,2016-10-26 12:21:00,M,45+,West
+224,7,Sprint,499.99,2016-10-26 13:28:00,F,18-24,North
+225,7,Sprint,499.99,2016-10-26 14:35:00,M,25-34,North
+226,7,Sprint,499.99,2016-10-26 15:42:00,F,35-44,South
+227,7,Sprint,499.99,2016-10-26 16:49:00,M,45+,South
+228,7,Sprint,499.99,2016-10-27 09:00:00,F,18-24,East
+229,7,Sprint,499.99,2016-10-27 10:07:00,M,25-34,East
+230,7,Sprint,499.99,2016-10-27 11:14:00,F,35-44,West
+231,7,Sprint,499.99,2016-10-27 12:21:00,M,45+,West
+232,7,Sprint,499.99,2016-10-27 13:28:00,F,18-24,North
+233,7,Sprint,499.99,2016-10-27 14:35:00,M,25-34,North
+234,7,Sprint,499.99,2016-10-27 15:42:00,F,35-44,South
+235,7,Sprint,499.99,2016-10-28 09:00:00,M,45+,South
+236,7,Sprint,499.99,2016-10-28 10:07:00,F,18-24,East
+237,7,Sprint,499.99,2016-10-28 11:14:00,M,25-34,East
+238,7,Sprint,499.99,2016-10-28 12:21:00,F,35-44,West
+239,7,Sprint,499.99,2016-10-28 13:28:00,M,45+,West
+240,7,Sprint,499.99,2016-10-28 14:35:00,F,18-24,North
+241,7,Sprint,499.99,2016-10-28 15:42:00,M,25-34,North
+242,7,Sprint,499.99,2016-10-29 09:00:00,F,35-44,South
+243,7,Sprint,499.99,2016-10-29 10:07:00,M,45+,South
+244,7,Sprint,499.99,2016-10-29 11:14:00,F,18-24,East
+245,7,Sprint,499.99,2016-10-29 12:21:00,M,25-34,East
+246,7,Sprint,499.99,2016-10-29 13:28:00,F,35-44,West
+247,7,Sprint,499.99,2016-10-29 14:35:00,M,45+,West
+248,7,Sprint,499.99,2016-10-30 09:00:00,F,18-24,North
+249,7,Sprint,499.99,2016-10-30 10:07:00,M,25-34,North
+250,7,Sprint,499.99,2016-10-30 11:14:00,F,35-44,South
+251,7,Sprint,499.99,2016-10-30 12:21:00,M,45+,South
+252,7,Sprint,499.99,2016-10-30 13:28:00,F,18-24,East
+253,7,Sprint,499.99,2016-10-30 14:35:00,M,25-34,East
+254,7,Sprint,499.99,2016-10-31 09:00:00,F,35-44,West
+255,7,Sprint,499.99,2016-10-31 10:07:00,M,45+,West
+256,7,Sprint,499.99,2016-10-31 11:14:00,F,18-24,North
+257,7,Sprint,499.99,2016-10-31 12:21:00,M,25-34,North
+258,7,Sprint,499.99,2016-10-31 13:28:00,F,35-44,South
+259,8,Sprint Limited Edition,699.99,2017-02-15 09:00:00,M,45+,South
+260,8,Sprint Limited Edition,699.99,2017-02-15 10:07:00,F,18-24,East
+261,8,Sprint Limited Edition,699.99,2017-02-15 11:14:00,M,25-34,East
+262,8,Sprint Limited Edition,699.99,2017-02-15 12:21:00,F,35-44,West
+263,8,Sprint Limited Edition,699.99,2017-02-15 13:28:00,M,45+,West
+264,8,Sprint Limited Edition,699.99,2017-02-15 14:35:00,F,18-24,North
+265,8,Sprint Limited Edition,699.99,2017-02-16 09:00:00,M,25-34,North
+266,8,Sprint Limited Edition,699.99,2017-02-16 10:07:00,F,35-44,South
+267,8,Sprint Limited Edition,699.99,2017-02-16 11:14:00,M,45+,South
+268,8,Sprint Limited Edition,699.99,2017-02-16 12:21:00,F,18-24,East
+269,8,Sprint Limited Edition,699.99,2017-02-16 13:28:00,M,25-34,East
+270,8,Sprint Limited Edition,699.99,2017-02-16 14:35:00,F,35-44,West
+271,8,Sprint Limited Edition,699.99,2017-02-17 09:00:00,M,45+,West
+272,8,Sprint Limited Edition,699.99,2017-02-17 10:07:00,F,18-24,North
+273,8,Sprint Limited Edition,699.99,2017-02-17 11:14:00,M,25-34,North
+274,8,Sprint Limited Edition,699.99,2017-02-17 12:21:00,F,35-44,South
+275,8,Sprint Limited Edition,699.99,2017-02-17 13:28:00,M,45+,South
+276,8,Sprint Limited Edition,699.99,2017-02-17 14:35:00,F,18-24,East
+277,8,Sprint Limited Edition,699.99,2017-02-17 15:42:00,M,25-34,East
+278,8,Sprint Limited Edition,699.99,2017-02-18 09:00:00,F,35-44,West
+279,8,Sprint Limited Edition,699.99,2017-02-18 10:07:00,M,45+,West
+280,8,Sprint Limited Edition,699.99,2017-02-18 11:14:00,F,18-24,North
+281,8,Sprint Limited Edition,699.99,2017-02-18 12:21:00,M,25-34,North
+282,8,Sprint Limited Edition,699.99,2017-02-18 13:28:00,F,35-44,South
+283,8,Sprint Limited Edition,699.99,2017-02-18 14:35:00,M,45+,South
+284,8,Sprint Limited Edition,699.99,2017-02-18 15:42:00,F,18-24,East
+285,8,Sprint Limited Edition,699.99,2017-02-19 09:00:00,M,25-34,East
+286,8,Sprint Limited Edition,699.99,2017-02-19 10:07:00,F,35-44,West
+287,8,Sprint Limited Edition,699.99,2017-02-19 11:14:00,M,45+,West
+288,8,Sprint Limited Edition,699.99,2017-02-19 12:21:00,F,18-24,North
+289,8,Sprint Limited Edition,699.99,2017-02-19 13:28:00,M,25-34,North
+290,8,Sprint Limited Edition,699.99,2017-02-19 14:35:00,F,35-44,South
+291,8,Sprint Limited Edition,699.99,2017-02-19 15:42:00,M,45+,South
+292,8,Sprint Limited Edition,699.99,2017-02-19 16:49:00,F,18-24,East
+293,8,Sprint Limited Edition,699.99,2017-02-20 09:00:00,M,25-34,East
+294,8,Sprint Limited Edition,699.99,2017-02-20 10:07:00,F,35-44,West
+295,8,Sprint Limited Edition,699.99,2017-02-20 11:14:00,M,45+,West
+296,8,Sprint Limited Edition,699.99,2017-02-20 12:21:00,F,18-24,North
+297,8,Sprint Limited Edition,699.99,2017-02-20 13:28:00,M,25-34,North
+298,8,Sprint Limited Edition,699.99,2017-02-20 14:35:00,F,35-44,South
+299,8,Sprint Limited Edition,699.99,2017-02-20 15:42:00,M,45+,South
+300,8,Sprint Limited Edition,699.99,2017-02-20 16:49:00,F,18-24,East
+301,8,Sprint Limited Edition,699.99,2017-02-21 09:00:00,M,25-34,East
+302,8,Sprint Limited Edition,699.99,2017-02-21 10:07:00,F,35-44,West
+303,8,Sprint Limited Edition,699.99,2017-02-21 11:14:00,M,45+,West
+304,8,Sprint Limited Edition,699.99,2017-02-21 12:21:00,F,18-24,North
+305,8,Sprint Limited Edition,699.99,2017-02-21 13:28:00,M,25-34,North
+306,8,Sprint Limited Edition,699.99,2017-02-21 14:35:00,F,35-44,South
+307,8,Sprint Limited Edition,699.99,2017-02-21 15:42:00,M,45+,South
+308,8,Sprint Limited Edition,699.99,2017-02-21 16:49:00,F,18-24,East
+309,8,Sprint Limited Edition,699.99,2017-02-21 17:56:00,M,25-34,East
+310,8,Sprint Limited Edition,699.99,2017-02-22 09:00:00,F,35-44,West
+311,8,Sprint Limited Edition,699.99,2017-02-22 10:07:00,M,45+,West
+312,8,Sprint Limited Edition,699.99,2017-02-22 11:14:00,F,18-24,North
+313,8,Sprint Limited Edition,699.99,2017-02-22 12:21:00,M,25-34,North
+314,8,Sprint Limited Edition,699.99,2017-02-22 13:28:00,F,35-44,South
+315,8,Sprint Limited Edition,699.99,2017-02-22 14:35:00,M,45+,South
+316,8,Sprint Limited Edition,699.99,2017-02-22 15:42:00,F,18-24,East
+317,8,Sprint Limited Edition,699.99,2017-02-22 16:49:00,M,25-34,East
+318,8,Sprint Limited Edition,699.99,2017-02-22 17:56:00,F,35-44,West
+319,8,Sprint Limited Edition,699.99,2017-02-23 09:00:00,M,45+,West
+320,8,Sprint Limited Edition,699.99,2017-02-23 10:07:00,F,18-24,North
+321,8,Sprint Limited Edition,699.99,2017-02-23 11:14:00,M,25-34,North
+322,8,Sprint Limited Edition,699.99,2017-02-23 12:21:00,F,35-44,South
+323,8,Sprint Limited Edition,699.99,2017-02-23 13:28:00,M,45+,South
+324,8,Sprint Limited Edition,699.99,2017-02-23 14:35:00,F,18-24,East
+325,8,Sprint Limited Edition,699.99,2017-02-23 15:42:00,M,25-34,East
+326,8,Sprint Limited Edition,699.99,2017-02-23 16:49:00,F,35-44,West
+327,8,Sprint Limited Edition,699.99,2017-02-23 17:56:00,M,45+,West
+328,8,Sprint Limited Edition,699.99,2017-02-24 09:00:00,F,18-24,North
+329,8,Sprint Limited Edition,699.99,2017-02-24 10:07:00,M,25-34,North
+330,8,Sprint Limited Edition,699.99,2017-02-24 11:14:00,F,35-44,South
+331,8,Sprint Limited Edition,699.99,2017-02-24 12:21:00,M,45+,South
+332,8,Sprint Limited Edition,699.99,2017-02-24 13:28:00,F,18-24,East
+333,8,Sprint Limited Edition,699.99,2017-02-24 14:35:00,M,25-34,East
+334,8,Sprint Limited Edition,699.99,2017-02-24 15:42:00,F,35-44,West
+335,8,Sprint Limited Edition,699.99,2017-02-24 16:49:00,M,45+,West
+336,8,Sprint Limited Edition,699.99,2017-02-24 17:56:00,F,18-24,North
+337,8,Sprint Limited Edition,699.99,2017-02-24 18:03:00,M,25-34,North
+338,8,Sprint Limited Edition,699.99,2017-02-25 09:00:00,F,35-44,South
+339,8,Sprint Limited Edition,699.99,2017-02-25 10:07:00,M,45+,South
+340,8,Sprint Limited Edition,699.99,2017-02-25 11:14:00,F,18-24,East
+341,8,Sprint Limited Edition,699.99,2017-02-25 12:21:00,M,25-34,East
+342,8,Sprint Limited Edition,699.99,2017-02-25 13:28:00,F,35-44,West
+343,8,Sprint Limited Edition,699.99,2017-02-25 14:35:00,M,45+,West
+344,8,Sprint Limited Edition,699.99,2017-02-25 15:42:00,F,18-24,North
+345,8,Sprint Limited Edition,699.99,2017-02-25 16:49:00,M,25-34,North
+346,8,Sprint Limited Edition,699.99,2017-02-25 17:56:00,F,35-44,South
+347,8,Sprint Limited Edition,699.99,2017-02-25 18:03:00,M,45+,South
+348,8,Sprint Limited Edition,699.99,2017-02-26 09:00:00,F,18-24,East
+349,8,Sprint Limited Edition,699.99,2017-02-26 10:07:00,M,25-34,East
+350,8,Sprint Limited Edition,699.99,2017-02-26 11:14:00,F,35-44,West
+351,8,Sprint Limited Edition,699.99,2017-02-26 12:21:00,M,45+,West
+352,8,Sprint Limited Edition,699.99,2017-02-26 13:28:00,F,18-24,North
+353,8,Sprint Limited Edition,699.99,2017-02-26 14:35:00,M,25-34,North
+354,8,Sprint Limited Edition,699.99,2017-02-26 15:42:00,F,35-44,South
+355,8,Sprint Limited Edition,699.99,2017-02-26 16:49:00,M,45+,South
+356,8,Sprint Limited Edition,699.99,2017-02-26 17:56:00,F,18-24,East
+357,8,Sprint Limited Edition,699.99,2017-02-26 18:03:00,M,25-34,East
+358,8,Sprint Limited Edition,699.99,2017-02-27 09:00:00,F,35-44,West
+359,8,Sprint Limited Edition,699.99,2017-02-27 10:07:00,M,45+,West
+360,8,Sprint Limited Edition,699.99,2017-02-27 11:14:00,F,18-24,North
+361,8,Sprint Limited Edition,699.99,2017-02-27 12:21:00,M,25-34,North
+362,8,Sprint Limited Edition,699.99,2017-02-27 13:28:00,F,35-44,South
+363,8,Sprint Limited Edition,699.99,2017-02-27 14:35:00,M,45+,South
+364,8,Sprint Limited Edition,699.99,2017-02-27 15:42:00,F,18-24,East
+365,8,Sprint Limited Edition,699.99,2017-02-27 16:49:00,M,25-34,East
+366,8,Sprint Limited Edition,699.99,2017-02-27 17:56:00,F,35-44,West
+367,8,Sprint Limited Edition,699.99,2017-02-27 18:03:00,M,45+,West
+368,8,Sprint Limited Edition,699.99,2017-02-27 09:10:00,F,18-24,North
+369,8,Sprint Limited Edition,699.99,2017-02-28 09:00:00,M,25-34,North
+370,8,Sprint Limited Edition,699.99,2017-02-28 10:07:00,F,35-44,South
+371,8,Sprint Limited Edition,699.99,2017-02-28 11:14:00,M,45+,South
+372,8,Sprint Limited Edition,699.99,2017-02-28 12:21:00,F,18-24,East
+373,8,Sprint Limited Edition,699.99,2017-02-28 13:28:00,M,25-34,East
+374,8,Sprint Limited Edition,699.99,2017-02-28 14:35:00,F,35-44,West
+375,8,Sprint Limited Edition,699.99,2017-02-28 15:42:00,M,45+,West
+376,8,Sprint Limited Edition,699.99,2017-02-28 16:49:00,F,18-24,North
+377,8,Sprint Limited Edition,699.99,2017-02-28 17:56:00,M,25-34,North
+378,8,Sprint Limited Edition,699.99,2017-02-28 18:03:00,F,35-44,South
+379,8,Sprint Limited Edition,699.99,2017-02-28 09:10:00,M,45+,South
+380,8,Sprint Limited Edition,699.99,2017-03-01 09:00:00,F,18-24,East
+381,8,Sprint Limited Edition,699.99,2017-03-01 10:07:00,M,25-34,East
+382,8,Sprint Limited Edition,699.99,2017-03-01 11:14:00,F,35-44,West
+383,8,Sprint Limited Edition,699.99,2017-03-01 12:21:00,M,45+,West
+384,8,Sprint Limited Edition,699.99,2017-03-01 13:28:00,F,18-24,North
+385,8,Sprint Limited Edition,699.99,2017-03-01 14:35:00,M,25-34,North
+386,8,Sprint Limited Edition,699.99,2017-03-01 15:42:00,F,35-44,South
+387,8,Sprint Limited Edition,699.99,2017-03-01 16:49:00,M,45+,South
+388,8,Sprint Limited Edition,699.99,2017-03-01 17:56:00,F,18-24,East
+389,8,Sprint Limited Edition,699.99,2017-03-01 18:03:00,M,25-34,East
+390,8,Sprint Limited Edition,699.99,2017-03-01 09:10:00,F,35-44,West
+391,8,Sprint Limited Edition,699.99,2017-03-02 09:00:00,M,45+,West
+392,8,Sprint Limited Edition,699.99,2017-03-02 10:07:00,F,18-24,North
+393,8,Sprint Limited Edition,699.99,2017-03-02 11:14:00,M,25-34,North
+394,8,Sprint Limited Edition,699.99,2017-03-02 12:21:00,F,35-44,South
+395,8,Sprint Limited Edition,699.99,2017-03-02 13:28:00,M,45+,South
+396,8,Sprint Limited Edition,699.99,2017-03-02 14:35:00,F,18-24,East
+397,8,Sprint Limited Edition,699.99,2017-03-02 15:42:00,M,25-34,East
+398,8,Sprint Limited Edition,699.99,2017-03-02 16:49:00,F,35-44,West
+399,8,Sprint Limited Edition,699.99,2017-03-02 17:56:00,M,45+,West
+400,8,Sprint Limited Edition,699.99,2017-03-02 18:03:00,F,18-24,North
+401,8,Sprint Limited Edition,699.99,2017-03-02 09:10:00,M,25-34,North
+402,8,Sprint Limited Edition,699.99,2017-03-02 10:17:00,F,35-44,South
+403,8,Sprint Limited Edition,699.99,2017-03-03 09:00:00,M,45+,South
+404,8,Sprint Limited Edition,699.99,2017-03-03 10:07:00,F,18-24,East
+405,8,Sprint Limited Edition,699.99,2017-03-03 11:14:00,M,25-34,East
+406,8,Sprint Limited Edition,699.99,2017-03-03 12:21:00,F,35-44,West
+407,8,Sprint Limited Edition,699.99,2017-03-03 13:28:00,M,45+,West
+408,8,Sprint Limited Edition,699.99,2017-03-03 14:35:00,F,18-24,North
+409,8,Sprint Limited Edition,699.99,2017-03-03 15:42:00,M,25-34,North
+410,8,Sprint Limited Edition,699.99,2017-03-03 16:49:00,F,35-44,South
+411,8,Sprint Limited Edition,699.99,2017-03-03 17:56:00,M,45+,South
+412,8,Sprint Limited Edition,699.99,2017-03-03 18:03:00,F,18-24,East
+413,8,Sprint Limited Edition,699.99,2017-03-03 09:10:00,M,25-34,East
+414,8,Sprint Limited Edition,699.99,2017-03-03 10:17:00,F,35-44,West
+415,8,Sprint Limited Edition,699.99,2017-03-04 09:00:00,M,45+,West
+416,8,Sprint Limited Edition,699.99,2017-03-04 10:07:00,F,18-24,North
+417,8,Sprint Limited Edition,699.99,2017-03-04 11:14:00,M,25-34,North
+418,8,Sprint Limited Edition,699.99,2017-03-04 12:21:00,F,35-44,South
+419,8,Sprint Limited Edition,699.99,2017-03-04 13:28:00,M,45+,South
+420,8,Sprint Limited Edition,699.99,2017-03-04 14:35:00,F,18-24,East
+421,8,Sprint Limited Edition,699.99,2017-03-04 15:42:00,M,25-34,East
+422,8,Sprint Limited Edition,699.99,2017-03-04 16:49:00,F,35-44,West
+423,8,Sprint Limited Edition,699.99,2017-03-04 17:56:00,M,45+,West
+424,8,Sprint Limited Edition,699.99,2017-03-04 18:03:00,F,18-24,North
+425,8,Sprint Limited Edition,699.99,2017-03-04 09:10:00,M,25-34,North
+426,8,Sprint Limited Edition,699.99,2017-03-04 10:17:00,F,35-44,South
+427,8,Sprint Limited Edition,699.99,2017-03-05 09:00:00,M,45+,South
+428,8,Sprint Limited Edition,699.99,2017-03-05 10:07:00,F,18-24,East
+429,8,Sprint Limited Edition,699.99,2017-03-05 11:14:00,M,25-34,East
+430,8,Sprint Limited Edition,699.99,2017-03-05 12:21:00,F,35-44,West
+431,8,Sprint Limited Edition,699.99,2017-03-05 13:28:00,M,45+,West
+432,8,Sprint Limited Edition,699.99,2017-03-05 14:35:00,F,18-24,North
+433,8,Sprint Limited Edition,699.99,2017-03-05 15:42:00,M,25-34,North
+434,8,Sprint Limited Edition,699.99,2017-03-05 16:49:00,F,35-44,South
+435,8,Sprint Limited Edition,699.99,2017-03-05 17:56:00,M,45+,South
+436,8,Sprint Limited Edition,699.99,2017-03-05 18:03:00,F,18-24,East
+437,8,Sprint Limited Edition,699.99,2017-03-05 09:10:00,M,25-34,East
+438,8,Sprint Limited Edition,699.99,2017-03-05 10:17:00,F,35-44,West
+439,8,Sprint Limited Edition,699.99,2017-03-05 11:24:00,M,45+,West
+440,8,Sprint Limited Edition,699.99,2017-03-06 09:00:00,F,18-24,North
+441,8,Sprint Limited Edition,699.99,2017-03-06 10:07:00,M,25-34,North
+442,8,Sprint Limited Edition,699.99,2017-03-06 11:14:00,F,35-44,South
+443,8,Sprint Limited Edition,699.99,2017-03-06 12:21:00,M,45+,South
+444,8,Sprint Limited Edition,699.99,2017-03-06 13:28:00,F,18-24,East
+445,8,Sprint Limited Edition,699.99,2017-03-06 14:35:00,M,25-34,East
+446,8,Sprint Limited Edition,699.99,2017-03-06 15:42:00,F,35-44,West
+447,8,Sprint Limited Edition,699.99,2017-03-06 16:49:00,M,45+,West
+448,8,Sprint Limited Edition,699.99,2017-03-06 17:56:00,F,18-24,North
+449,8,Sprint Limited Edition,699.99,2017-03-06 18:03:00,M,25-34,North
+450,8,Sprint Limited Edition,699.99,2017-03-06 09:10:00,F,35-44,South
+451,8,Sprint Limited Edition,699.99,2017-03-06 10:17:00,M,45+,South
+452,8,Sprint Limited Edition,699.99,2017-03-06 11:24:00,F,18-24,East
+453,8,Sprint Limited Edition,699.99,2017-03-07 09:00:00,M,25-34,East
+454,8,Sprint Limited Edition,699.99,2017-03-07 10:07:00,F,35-44,West
+455,8,Sprint Limited Edition,699.99,2017-03-07 11:14:00,M,45+,West
+456,8,Sprint Limited Edition,699.99,2017-03-07 12:21:00,F,18-24,North
+457,8,Sprint Limited Edition,699.99,2017-03-07 13:28:00,M,25-34,North
+458,8,Sprint Limited Edition,699.99,2017-03-07 14:35:00,F,35-44,South
+459,8,Sprint Limited Edition,699.99,2017-03-07 15:42:00,M,45+,South
+460,8,Sprint Limited Edition,699.99,2017-03-07 16:49:00,F,18-24,East
+461,8,Sprint Limited Edition,699.99,2017-03-07 17:56:00,M,25-34,East
+462,8,Sprint Limited Edition,699.99,2017-03-07 18:03:00,F,35-44,West
+463,8,Sprint Limited Edition,699.99,2017-03-07 09:10:00,M,45+,West
+464,8,Sprint Limited Edition,699.99,2017-03-07 10:17:00,F,18-24,North
+465,8,Sprint Limited Edition,699.99,2017-03-07 11:24:00,M,25-34,North

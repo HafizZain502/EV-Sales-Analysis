@@ -1,0 +1,5 @@
+week_from_launch,window_start,window_end,days_covered,window_status,sales,change_vs_prev_window_pct
+1,2016-10-10,2016-10-16,7,full,112,
+2,2016-10-17,2016-10-23,7,full,90,-19.64
+3,2016-10-24,2016-10-30,7,full,51,-43.33
+4,2016-10-31,2016-10-31,1,partial,5,

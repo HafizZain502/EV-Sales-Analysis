@@ -1,0 +1,3 @@
+# Versions used for the tested run (Python 3.14.6, SQLite 3.53.2 from the standard library).
+matplotlib==3.11.0
+pytest==9.0.3

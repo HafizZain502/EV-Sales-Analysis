@@ -1,0 +1,9 @@
+product_id,model,gender,age_group,num_of_sales
+7,Sprint,F,18-24,64
+7,Sprint,F,35-44,65
+7,Sprint,M,25-34,65
+7,Sprint,M,45+,64
+8,Sprint Limited Edition,F,18-24,52
+8,Sprint Limited Edition,F,35-44,51
+8,Sprint Limited Edition,M,25-34,52
+8,Sprint Limited Edition,M,45+,52
